@@ -23,6 +23,6 @@ To demonstrate practical knowledge of Linux, Shell Scripting, API Interaction, G
 - Markdown Documentation
 
 ## Author
-Garima Sharma
+Vivan Sharma
 
 B.Tech CSE (Core)
